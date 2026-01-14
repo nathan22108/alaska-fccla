@@ -1,0 +1,196 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Alaska FCCLA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header>
+  <div class="logo">Alaska FCCLA</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#events">Events</a>
+    <a href="#involved">Get Involved</a>
+    <a href="#resources">Resources</a>
+    <a href="#news">News</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h1>Family, Career & Community Leaders of Alaska</h1>
+  <p>The Ultimate Leadership Experience</p>
+  <a class="btn" href="#involved">Join FCCLA</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About FCCLA</h2>
+  <p>
+    Family, Career and Community Leaders of America (FCCLA) is a national
+    career and technical student organization that empowers students through
+    Family and Consumer Sciences education.
+  </p>
+  <p>
+    Alaska FCCLA prepares students for leadership, career readiness,
+    and community involvement while supporting families and strengthening
+    Alaska communities.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Mission</h3>
+      <p>To promote personal growth and leadership development through Family and Consumer Sciences.</p>
+    </div>
+    <div class="card">
+      <h3>Vision</h3>
+      <p>Students taking action for strong families, careers, and communities.</p>
+    </div>
+    <div class="card">
+      <h3>Motto</h3>
+      <p>Toward New Horizons</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="alt">
+  <h2>Programs</h2>
+
+  <h3>National FCCLA Programs</h3>
+  <ul>
+    <li>Career Connection</li>
+    <li>Financial Fitness</li>
+    <li>Families First</li>
+    <li>Power of One</li>
+    <li>Student Body</li>
+    <li>Community Service</li>
+  </ul>
+
+  <h3>Alaska FCCLA State Programs</h3>
+  <ul>
+    <li>State Leadership Recognition</li>
+    <li>Chapter Excellence Awards</li>
+    <li>Community Impact Projects</li>
+    <li>Membership Growth Campaign</li>
+  </ul>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+  <h2>Events</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>State Leadership Conference (SLC)</h3>
+      <p>
+        Alaska FCCLA’s annual leadership conference includes competitive events,
+        leadership workshops, guest speakers, and community service projects.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Regional Leadership Events</h3>
+      <p>
+        Students participate in leadership activities within Alaska’s regions
+        to build teamwork and chapter connections.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>National Leadership Conference (NLC)</h3>
+      <p>
+        Alaska FCCLA members compete and represent the state at the
+        FCCLA National Leadership Conference.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- GET INVOLVED -->
+<section id="involved" class="alt">
+  <h2>Get Involved</h2>
+
+  <h3>Students</h3>
+  <p>
+    Join FCCLA through your Family and Consumer Sciences class to gain leadership
+    skills, compete, and make a difference in your community.
+  </p>
+
+  <h3>Advisers</h3>
+  <p>
+    FCCLA advisers guide chapters and help students develop leadership,
+    career skills, and confidence.
+  </p>
+
+  <h3>Supporters & Alumni</h3>
+  <p>
+    Support Alaska FCCLA through mentoring, sponsorships, or volunteering.
+  </p>
+</section>
+
+<!-- RESOURCES -->
+<section id="resources">
+  <h2>Resources</h2>
+  <ul>
+    <li>FCCLA National Website</li>
+    <li>Competitive Events Manuals</li>
+    <li>Chapter Forms & Documents</li>
+    <li>Scholarship Information</li>
+    <li>Adviser Toolkits</li>
+  </ul>
+</section>
+
+<!-- NEWS -->
+<section id="news" class="alt">
+  <h2>News & Updates</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Chapter Spotlight</h3>
+      <p>Celebrating Alaska FCCLA chapters making a difference.</p>
+    </div>
+
+    <div class="card">
+      <h3>Upcoming Deadlines</h3>
+      <p>Conference registrations, competition deadlines, and events.</p>
+    </div>
+
+    <div class="card">
+      <h3>Member Achievements</h3>
+      <p>Recognizing outstanding FCCLA members across Alaska.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+
+  <p>Email: nathanbloom221@gmail.comp>
+  <p>Phone: (907) 726-7590</p>
+
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Alaska FCCLA | Family, Career & Community Leaders of America</p>
+  <p>Affiliated with National FCCLA</p>
+</footer>
+
+</body>
+</html>
